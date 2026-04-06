@@ -30,6 +30,7 @@ A **Vapi-powered AI voice receptionist** for Cure Clinic that handles patient ca
 | Workflow | Image | Function |
 |----------|-------|----------|
 | **MCP Server** | ![MCP](mcp_server.png) | Main voice agent orchestrator |
+| **New Client** | ![New Client](new_client.png) | Create new patient records |
 | **Book Event** | ![Book](book_event.png) | Create new appointments |
 | **Check Availability** | ![Check](check_avaibility.png) | Verify slot availability |
 | **Client Lookup** | ![Lookup](client_lookup.png) | Find patient records |
@@ -62,6 +63,7 @@ The voice agent is trained on `Cure Clinic Knowledge Base.docx` containing:
 
 1. **Import workflows** (in order):
    ```
+   New Client CRM.json
    Client Lookup.json
    Check Avaibility.json
    Book Event.json
@@ -76,7 +78,7 @@ The voice agent is trained on `Cure Clinic Knowledge Base.docx` containing:
    - Create new assistant in Vapi dashboard
    - Upload `Cure Clinic Knowledge Base.docx` as knowledge base
    - Set webhook URL to n8n MCP Server endpoint
-   - Configure functions: book_event, check_availability, client_lookup, etc.
+   - Configure functions: new_client, book_event, check_availability, client_lookup, etc.
 
 3. **Configure n8n credentials**:
    - Google Calendar OAuth2
